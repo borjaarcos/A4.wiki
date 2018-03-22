@@ -1,0 +1,2 @@
+Welcome to the A4 wiki!
+Para empezar tienes que preparar la consulta con la función query. Con bind se cogen los parámetros que le quieres pasar a la query. Con execute se ejecuta la consulta. Resultset te devuelve en una array el resultado de la consulta. RowCount te devuelve el número de filas afectadas. Finalmente single te devuelve un único resultado de la consulta.
